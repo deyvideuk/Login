@@ -1,0 +1,43 @@
+
+form{
+    color: var(--color-btn-primary);
+    background-color: white;
+    padding: 30px 50px;
+    position: absolute;
+    width: 100%;
+    max-width: 400px;
+    min-width: 350px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -150px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.205);
+}
+
+a{
+    color: var(--color-btn-primary);
+}
+
+a:hover{
+    color: var(--color-btn-primary-hover);
+}
+
+.btn{
+    background-color: var(--color-btn-primary);
+    color: white;
+    font-weight: 600;
+    position: relative;
+}
+
+.btn::before{
+    content: " ";
+    position: absolute;
+    border: 1px solid red;
+    width: 500px;
+    height: 500px;
+    background-color: red;
+}
+
+.btn:hover{
+    background-color: var(--color-btn-primary-hover);
+    color: white;
+}

@@ -1,0 +1,40 @@
+header{
+    /* border: 1px solid red; */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    gap: 30px;
+    background-color: var(--color-theme);
+    color: white;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+
+.area-logo{
+    /* border: 1px solid red; */
+    display: flex;
+    width: 100%;
+    max-width: 170px;
+    object-fit: contain;
+}
+
+.area-logo img{
+    display: flex;
+    width: 100%;
+}
+
+.area-titulo{
+    /* border: 1px solid red; */
+    word-wrap: break-word;
+    width: 100%;
+    max-width: 400px;
+    padding: 5px;
+    text-align: left;
+    font-weight: 200 !important;
+}
+
+.area-titulo h2{
+    font-size: clamp(1rem, 1.2vw, 2rem);
+}

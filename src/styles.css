@@ -1,1 +1,18 @@
 /* You can add global styles to this file, and also import other style files */
+
+:root{
+    --color-theme: #0095BA;
+    --color-btn-primary: #00C2C1;
+    --color-btn-primary-hover: #009797;
+    --color-background: #F2F2F2;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body, html{
+    background-color: var(--color-background);
+}
